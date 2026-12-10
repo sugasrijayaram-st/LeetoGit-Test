@@ -40,4 +40,12 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
 <!---LeetCode Topics End-->
