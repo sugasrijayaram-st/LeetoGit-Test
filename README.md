@@ -7,6 +7,7 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0001-two-sum/) | Easy |
+| [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0031-next-permutation/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -15,5 +16,10 @@ Testing automatic LeetCode solution synchronization
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0031-next-permutation/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
