@@ -10,6 +10,7 @@ Testing automatic LeetCode solution synchronization
 | [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0031-next-permutation/) | Medium |
 | [0053-maximum-subarray](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0053-maximum-subarray/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -34,4 +35,9 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0053-maximum-subarray/) | Medium |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 <!---LeetCode Topics End-->
