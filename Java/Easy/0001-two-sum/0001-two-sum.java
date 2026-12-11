@@ -5,6 +5,8 @@ class Solution {
         
         HashMap<Integer, Integer> map = new HashMap<>();
 
+        // Find the complement using a HashMap.
+
         for (int i = 0; i < nums.length; i++) {
             if (map.containsKey(target - nums[i]))
                 return new int[] { i, map.get(target - nums[i]) };
