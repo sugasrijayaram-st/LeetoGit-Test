@@ -14,6 +14,7 @@ Testing automatic LeetCode solution synchronization
 | [0118-pascals-triangle](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0118-pascals-triangle/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
+| [0283-move-zeroes](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0283-move-zeroes/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -25,6 +26,7 @@ Testing automatic LeetCode solution synchronization
 | [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0075-sort-colors/) | Medium |
+| [0283-move-zeroes](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0283-move-zeroes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
