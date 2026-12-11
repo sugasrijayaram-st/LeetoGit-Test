@@ -30,6 +30,7 @@ Testing automatic LeetCode solution synchronization
 | [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0031-next-permutation](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0031-next-permutation/) | Medium |
 | [0075-sort-colors](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0075-sort-colors/) | Medium |
+| [0125-valid-palindrome](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0283-move-zeroes/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -82,5 +83,6 @@ Testing automatic LeetCode solution synchronization
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0125-valid-palindrome](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
