@@ -21,6 +21,7 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0001-two-sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0001-two-sum/) | Easy |
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -35,6 +36,7 @@ Testing automatic LeetCode solution synchronization
 | [0015-3sum](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0015-3sum/) | Medium |
 | [0075-sort-colors](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0075-sort-colors/) | Medium |
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
+| [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -75,4 +77,8 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
 <!---LeetCode Topics End-->
