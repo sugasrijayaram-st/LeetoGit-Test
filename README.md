@@ -12,6 +12,7 @@ Testing automatic LeetCode solution synchronization
 | [0053-maximum-subarray](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0053-maximum-subarray/) | Medium |
 | [0075-sort-colors](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0075-sort-colors/) | Medium |
 | [0118-pascals-triangle](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0118-pascals-triangle/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
@@ -47,6 +48,7 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0053-maximum-subarray/) | Medium |
 | [0118-pascals-triangle](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0118-pascals-triangle/) | Easy |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
