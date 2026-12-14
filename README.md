@@ -59,12 +59,14 @@ Testing automatic LeetCode solution synchronization
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
@@ -107,4 +109,8 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
