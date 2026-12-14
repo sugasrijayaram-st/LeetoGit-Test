@@ -61,6 +61,7 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
+| [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
@@ -83,10 +84,12 @@ Testing automatic LeetCode solution synchronization
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
 ## Number Theory
@@ -129,4 +132,8 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 <!---LeetCode Topics End-->
