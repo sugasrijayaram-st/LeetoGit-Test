@@ -17,6 +17,7 @@ Testing automatic LeetCode solution synchronization
 | [0217-contains-duplicate](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0217-contains-duplicate/) | Easy |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0283-move-zeroes/) | Easy |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +61,7 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -85,4 +87,24 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+## Bézout's Lemma
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+## Extended Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 <!---LeetCode Topics End-->
