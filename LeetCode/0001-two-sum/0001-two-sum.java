@@ -1,7 +1,8 @@
 class Solution {
     public int[] twoSum(int[] nums, int target) {
 
-        //Store previously visited numbers
+        
+        //Store previously visited number 
 
         HashMap<Integer, Integer> map = new HashMap<>();
 
