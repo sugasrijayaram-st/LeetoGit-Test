@@ -136,4 +136,10 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
+
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0197-rising-temperature](./LeetCode/0197-rising-temperature/) | Easy |
+
 <!---LeetCode Topics End-->
