@@ -141,5 +141,6 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0197-rising-temperature](./LeetCode/0197-rising-temperature/) | Easy |
+| [0577-employee-bonus](./LeetCode/0577-employee-bonus/) | Easy |
 
 <!---LeetCode Topics End-->
