@@ -63,6 +63,7 @@ Testing automatic LeetCode solution synchronization
 | [0050-powx-n](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0050-powx-n/) | Medium |
 | [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](./LeetCode/0319-bulb-switcher/) | Medium |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
 ## Recursion
 | Problem Name | Difficulty |
@@ -142,5 +143,11 @@ Testing automatic LeetCode solution synchronization
 | ------- | ------- |
 | [0197-rising-temperature](./LeetCode/0197-rising-temperature/) | Easy |
 | [0577-employee-bonus](./LeetCode/0577-employee-bonus/) | Easy |
+
+
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](./LeetCode/0319-bulb-switcher/) | Medium |
 
 <!---LeetCode Topics End-->
