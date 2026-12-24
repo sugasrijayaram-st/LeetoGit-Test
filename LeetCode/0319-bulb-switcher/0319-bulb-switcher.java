@@ -6,9 +6,7 @@ class Solution {
         else if (n == 1)
             return 1;
 
-        int bulb = (int) Math.sqrt(n);
-
-        return bulb;
+        return (int) Math.sqrt(n);
 
     }
 }
