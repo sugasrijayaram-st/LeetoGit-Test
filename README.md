@@ -65,6 +65,7 @@ Testing automatic LeetCode solution synchronization
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 | [0319-bulb-switcher](./LeetCode/0319-bulb-switcher/) | Medium |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+| [3894-traffic-signal-color](./LeetCode/3894-traffic-signal-color/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +94,7 @@ Testing automatic LeetCode solution synchronization
 | [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
 | [0125-valid-palindrome](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Easy/0125-valid-palindrome/) | Easy |
 | [0242-valid-anagram](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0242-valid-anagram/) | Easy |
+| [3894-traffic-signal-color](./LeetCode/3894-traffic-signal-color/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -137,6 +139,7 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0067-add-binary/) | Medium |
+| [3894-traffic-signal-color](./LeetCode/3894-traffic-signal-color/) | Easy |
 
 ## Database
 | Problem Name | Difficulty |
