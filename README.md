@@ -18,6 +18,7 @@ Testing automatic LeetCode solution synchronization
 | [0268-missing-number](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/0283-move-zeroes/) | Easy |
 | [1250-check-if-it-is-a-good-array](https://github.com/sugasrijayaram-st/LeetoGit-Test/tree/main/Java/Hard/1250-check-if-it-is-a-good-array/) | Hard |
+| [3964-minimum-lights-to-illuminate-a-road](./LeetCode/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -152,5 +153,11 @@ Testing automatic LeetCode solution synchronization
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0319-bulb-switcher](./LeetCode/0319-bulb-switcher/) | Medium |
+
+
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3964-minimum-lights-to-illuminate-a-road](./LeetCode/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 
 <!---LeetCode Topics End-->
